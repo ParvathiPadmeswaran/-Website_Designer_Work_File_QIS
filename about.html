@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWorld</title>
+
+<link rel="stylesheet" href="static/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="static/css/style.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-black sticky-top">
+  <div class="container">
+    <a href="home.html"  class=" text-decoration-none"><img src="static/images/logo.jpg" alt="" height="100px" width="100px">
+      <span style="color: rgb(16, 80, 120); font-size: 1.5rem; margin-left: 10px;">TechWorld</span></a>
+    
+    <div>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" onclick="goto('home.html')">Home</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('about.html')">About</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('Contact.html')">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('register.html')">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- About -->
+
+<div class="container mt-4">
+  <h1 class="text-center mb-4" id="head1">Who Are We ? </h1>
+  <div class="row">
+    
+    <div class="col-md-6 img">
+      <img src="static/images/9.jpg" class="about-img w-100">
+    </div>
+
+    <div class="col-md-6">
+      <h3 id="head2">TechWorld... Where World Met Technology</h3>
+      <p id="p1">A world where technology is not just a tool, but a force for good connecting people, enabling progress, 
+and shaping a better future.TechWorld is a globally trusted leader in technology innovation, 
+admired for dedication to excellence, commitment to people, and contributions to society.</p>
+<p id="p1">
+TechWorld aim to set new standards in the tech industry by fostering a culture of creativity, diversity, and integrity. 
+TechWorld aspire to build solutions that leave a lasting legacy not just for our clients, but for communities and generations to come.
+</p>
+   
+<p id="moreText" style="display:none;" id="p1">
+  To create transformative digital solutions that not only solve today’s problems but also anticipate tomorrow’s needs. 
+  TechWorld strive to empower businesses and individuals alike by delivering reliable, innovative, and user-centric technology. 
+  We believe that technology should enhance lives, fuel progress, and unlock potential wherever it’s needed most. 
+  Our purpose is clear: to drive meaningful impact through intelligent, sustainable innovation...
+</p>
+
+<button onclick="toggleText()" class="btn btn-primary mt-2">Read More</button>
+    </div>
+
+  </div>
+</div>
+<!-- About End -->
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+  <p>© <span id="year"></span> TechWorld</p>
+</footer>
+
+<script>
+document.getElementById("year").innerHTML=new Date().getFullYear();
+</script>
+
+<script src="static/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/script.js"></script>
+</body>
+</html>

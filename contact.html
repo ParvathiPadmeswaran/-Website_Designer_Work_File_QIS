@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWorld</title>
+
+<link rel="stylesheet" href="static/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="static/css/style.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-black sticky-top">
+  <div class="container">
+    <a href="home.html"  class=" text-decoration-none"><img src="static/images/logo.jpg" alt="" height="100px" width="100px">
+      <span style="color: rgb(16, 80, 120); font-size: 1.5rem; margin-left: 10px;">TechWorld</span></a>
+    
+    <div>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" onclick="goto('home.html')">Home</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('about.html')">About</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('Contact.html')">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('register.html')">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Contact -->
+
+<div class="container mt-4">
+  <h1 class="text-center mb-4" id="head1">Contact Us</h1>
+
+  <div class="row">
+    <div class="col-md-6 mb-4">
+      <h3 class="mb-3">Get in Touch</h3>
+      <p><strong>Address: </strong>Infopark Campus, Kochi, Kakkanad, Kerala</p>
+      <p><strong>Email: </strong>TechWorld@tech.com</p>
+      <p><strong>Phone: </strong>+91 8823546591</p>
+    </div>
+
+    <div class="col-md-6">
+      <h3 class="mb-3">Our Location</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12933.300250226772!2d76.35331743245763!3d10.008278191558661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080b62a7688a1d%3A0xea20f6a86d090450!2sInfopark%20Campus%2C%20Kochi%2C%20Kakkanad%2C%20Kerala!5e1!3m2!1sen!2sin!4v1770875726043!5m2!1sen!2sin"
+        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" id="map"></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- Contact End -->
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+  <p>© <span id="year"></span> TechWorld</p>
+</footer>
+
+<script>
+document.getElementById("year").innerHTML=new Date().getFullYear();
+</script>
+
+<script src="static/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/script.js"></script>
+</body>
+</html>

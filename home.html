@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWorld</title>
+
+<link rel="stylesheet" href="static/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="static/css/style.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-black sticky-top">
+  <div class="container">
+    <a href="home.html"  class=" text-decoration-none"><img src="static/images/logo.jpg" alt="" height="100px" width="100px">
+      <span style="color: rgb(16, 80, 120); font-size: 1.5rem; margin-left: 10px;">TechWorld</span></a>
+    
+    <div>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" onclick="goto('home.html')">Home</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('about.html')">About</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('Contact.html')">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="goto('register.html')">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Home -->
+
+<div class="slide"
+     data-bs-ride="carousel"
+     data-bs-interval="2000"
+     data-bs-pause="false">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="static/images/1.jpg" class="carousel-img" >
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/2.jpg" class="carousel-img">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/3.jpg" class="carousel-img">
+    </div>
+    
+  </div>
+
+<div class="container mt-4">
+
+  <div class="row">
+    <div class="col-md-4 mb-3"><div class="grid-div"><img src="static/images/4.jpg" class="grid-img"></div></div>
+    <div class="col-md-4 mb-3"><div class="grid-div"><img src="static/images/5.jpg" class="grid-img"></div></div> 
+    <!-- card card-img-top -->
+    <div class="col-md-4 mb-3"><div class="grid-div"><img src="static/images/6.jpg" class="grid-img"></div></div> 
+    <div class="col-md-4 mb-3"><div class="grid-div"><img src="static/images/7.jpg" class="grid-img"></div></div>
+    <div class="col-md-4 mb-3"><div class="grid-div"><img src="static/images/8.jpg" class="grid-img"></div></div>
+    <div class="col-md-4 mb-3"><div class="grid-div"><img src="static/images/10.jpg" class="grid-img"></div></div>
+  </div>
+
+</div>
+
+<!-- Home End -->
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+  <p>© <span id="year"></span> TechWorld</p>
+</footer>
+
+<script>
+document.getElementById("year").innerHTML=new Date().getFullYear();
+</script>
+
+<script src="static/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/script.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWorld</title>
+
+<link rel="stylesheet" href="static/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="static/css/style.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-black sticky-top">
+  <div class="container">
+    <a href="home.html"  class=" text-decoration-none"><img src="static/images/logo.jpg" alt="" height="100px" width="100px">
+      <span style="color: rgb(16, 80, 120); font-size: 1.5rem; margin-left: 10px;">TechWorld</span></a>
+  </div>
+</nav>
+
+<!-- Thanks -->
+
+<div class="container text-center mt-5 min-vh-100" id="thank">
+  <h1 class="mt-5">Thank You for Registering!</h1>
+  
+  <button class="btn btn-primary mt-3 " onclick="goto('home.html')">Return to Home</button>
+</div>
+
+<!-- Thanks End -->
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+  <p>© <span id="year"></span> TechWorld</p>
+</footer>
+
+<script>
+document.getElementById("year").innerHTML=new Date().getFullYear();
+</script>
+
+<script src="static/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/script.js"></script>
+</body>
+</html>
