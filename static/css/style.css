@@ -1,0 +1,62 @@
+.nav-link{
+    color: white;
+}
+.nav-link:hover{
+    color: rgb(11, 18, 122);
+}
+
+.carousel-img{
+    height: 600px;      
+    width: 100%;       
+    object-fit: cover;  
+}
+
+
+.about-img{
+   border-radius: 10px;
+
+}
+
+/* .img{
+    background-color: aqua;
+} */
+
+/* .grid-div{
+    padding: auto;
+} */
+
+.grid-img{
+    border-radius: 10px;
+    height: 300px;
+    width: 400px;
+}
+
+#head1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(32, 32, 185);
+
+}
+#head2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+    color: rgb(74, 74, 194);
+
+}
+
+#p1{
+    text-align: justify;
+}
+#map{
+    border-radius: 2px;
+}
+
+#form1{
+    background-color: rgb(213, 213, 230);
+    border-radius: 10px;
+    width: 500px;
+}
+
+#thank{
+    justify-content: center;
+
+}
